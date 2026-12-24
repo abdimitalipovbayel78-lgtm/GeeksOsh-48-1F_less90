@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поймай крота</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>🐹 Поймай крота</h1>
+    <p>Поймай как можно больше кротов за 20 секунд!</p>
+
+    <div class="stats">
+      <p>Время: <span id="timer">20</span> сек.</p>
+      <p>Очки: <span id="score">0</span></p>
+    </div>
+
+    <div class="board">
+      <button class="cell" aria-label="Клетка 1"></button>
+      <button class="cell" aria-label="Клетка 2"></button>
+      <button class="cell" aria-label="Клетка 3"></button>
+      <button class="cell" aria-label="Клетка 4"></button>
+      <button class="cell" aria-label="Клетка 5"></button>
+      <button class="cell" aria-label="Клетка 6"></button>
+    </div>
+
+    <button id="start">Начать игру</button>
+    <p id="message" role="status">Готов к игре?</p>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
